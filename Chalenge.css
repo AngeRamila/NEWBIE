@@ -1,0 +1,33 @@
+body{
+    background-color: rgba(126, 126, 127, 0.073);
+}
+.main{
+    background-color: white;
+    border: 5px solid black;
+    font-family: sans-serif;
+    font-size: normal;
+    width: 500px;
+    margin: 0 auto;
+}
+h1{
+    background-color: rgba(167, 165, 165, 0.397);
+    text-align: center;
+}
+/*#small{
+    font-size: smaller;
+}*/
+a:hover{
+    color: red;
+    font-weight: bold;
+}
+a:link{
+    color: black;
+}
+button:hover{
+    background-color: white;
+    color: black;
+}
+button{
+    background-color: black;
+    color: white;
+}
